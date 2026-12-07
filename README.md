@@ -1,5 +1,9 @@
 # Token Launch Radar — model radar-3
 
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/Eylock/token-launch-radar/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/Eylock/token-launch-radar/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
 A token-radar-01 entry. It reads the sealed DefiLlama snapshot, ranks every
 pre-token protocol by what its token would be worth if it launched today, and
 hands in a static dashboard: a sortable, filterable board, a detail view for
